@@ -124,6 +124,41 @@ async function main() {
         }
     });
 
+    // 4. Generate sitemap.xml automatically
+    const baseUrl = 'https://vulugames.com';
+    const today = new Date().toISOString().split('T')[0];
+
+    const staticPages = [
+        '/',
+        '/about.html',
+        '/contact.html',
+        '/disclaimer.html',
+        '/privacy-policy.html',
+        '/terms.html'
+    ];
+
+    const categoryUrls = uniqueCategories
+        .filter(cat => fs.existsSync(path.join(__dirname, cat, 'index.html')))
+        .map(cat => `/${cat}/`);
+
+    const gameUrls = games
+        .filter(g => g.pkg_id && fs.existsSync(path.join(__dirname, 'package', String(g.pkg_id).trim(), 'index.html')))
+        .map(g => `/package/${String(g.pkg_id).trim()}/`);
+
+    const allUrls = [...new Set([...staticPages, ...categoryUrls, ...gameUrls])];
+
+    const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${allUrls.map(route => `  <url>
+    <loc>${baseUrl}${route}</loc>
+    <lastmod>${today}</lastmod>
+  </url>`).join('\n')}
+</urlset>
+`;
+
+    fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), sitemapXml, 'utf8');
+    console.log(`sitemap.xml successfully generate ho gaya hai (${allUrls.length} URLs)!`);
+
     console.log('Build process 100% successfully complete ho gaya hai!');
 }
 
