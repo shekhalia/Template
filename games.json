@@ -1,4 +1,12 @@
-[  {
+[   {
+    "pkg_id": "888i",
+    "game_name": "888i",
+    "logo": "888i.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "other"
+  },
+  {
     "pkg_id": "raj7",
     "game_name": "RAJ 7",
     "logo": "raj7.webp",
