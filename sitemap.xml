@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main & Static Pages -->
+  <url>
+    <loc>https://vulugames.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/contact.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/disclaimer.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/privacy-policy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/terms.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+
+  <!-- Category Pages -->
+  <url>
+    <loc>https://vulugames.com/cgs/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/diwa/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/other/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/yono/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+
+  <!-- Games in package/ -->
+  <url>
+    <loc>https://vulugames.com/package/cashrummy/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/diwarich/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/moneyrummy/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/raj7/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/rushgala/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/spindost/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://vulugames.com/package/yonoocean/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+
+</urlset>
