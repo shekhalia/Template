@@ -1,10 +1,7 @@
 User-agent: *
-Disallow: /search*
-Disallow: /package/*/download
-Disallow: /package/*/download/
-Disallow: /login*
-Disallow: /logout*
-User-agent: Mediapartners-Google
 Allow: /
-User-agent: Google-Display-Ads-Bot
-Allow: /
+
+Disallow: /build.js
+Disallow: /node_modules/
+
+Sitemap: https://vulugames.com/sitemap.xml
