@@ -1,4 +1,12 @@
 [ {
+    "pkg_id": "dev7",
+    "game_name": "DEV7",
+    "logo": "dev7.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "cgs"
+  },
+  {
     "pkg_id": "woboslots",
     "game_name": "WOBO SLOTS",
     "logo": "woboslots.webp",
