@@ -1,4 +1,20 @@
-[ {
+[  {
+    "pkg_id": "p8game",
+    "game_name": "P8.GAME",
+    "logo": "p8game.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "cgs"
+  },
+ {
+    "pkg_id": "yonosilver",
+    "game_name": "Yono Silver",
+    "logo": "yonosilver.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "yono"
+  },
+  {
     "pkg_id": "dev7",
     "game_name": "DEV7",
     "logo": "dev7.webp",
