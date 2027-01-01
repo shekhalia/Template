@@ -1,4 +1,12 @@
-[{
+[ {
+    "pkg_id": "glowrummy",
+    "game_name": "GLOW RUMMY",
+    "logo": "glowrummy.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "yono"
+  },
+  {
     "pkg_id": "games2027",
     "game_name": "GAMES 2027",
     "logo": "games2027.webp",
