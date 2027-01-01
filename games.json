@@ -1,4 +1,12 @@
-[ {
+[  {
+    "pkg_id": "aaowin",
+    "game_name": "AAO WIN",
+    "logo": "aaowin.webp",
+    "new_release": true,
+    "popular": true,
+    "category": "yono"
+  },
+  {
     "pkg_id": "glowrummy",
     "game_name": "GLOW RUMMY",
     "logo": "glowrummy.webp",
